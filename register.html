@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+  <!-- Identitas HTML -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Akun</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="ikon" href="Ikon Toko.png" type="Ikon" />
+  </head>
+  <!-- Style Latar Belakang -->
+  <style>
+       body {
+      position: relative;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #ffffff;
+      min-height: 100vh;
+      overflow-y: auto;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-image: url('2. Login User.jpg');
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      filter: blur(3px);
+      z-index: -1;
+    }
+  </style>
+  <!-- Isi -->
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="index.html" class="logo"
+        ><img src="Ikon Toko.png" alt="Logo Toko" style="height: 40px"
+      /></a>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+      </ul>
+    </nav>
+    <!-- Form Register -->
+<div style="display:flex;justify-content:center;align-items:center;margin:40px 0;">
+        <form style="background:rgb(85, 136, 59,0.3);padding:30px;border-radius:12px;box-shadow:0 0 15px rgba(0,0,0,0.5);width:320px;" action="index.html" method="post">
+        <div style="display: flex; justify-content: center; margin-bottom: 20px;"><img style="width: 85px; height: 81px;" src="Ikon Toko.png" alt="ikon">
+            </div>
+<!-- Register Akun -->
+        <h2 style="text-align:center;margin-bottom:20px;color:#ffffff;">Register Akun</h2>
+         <!-- Kolom Username -->
+        <label for="username" style="display:block;margin-bottom:6px;color:#ffffff">Username</label>
+        <input type="text" id="username" name="username" placeholder="Masukkan username" style="width:100%;padding:10px;margin-bottom:12px;border:none;border-radius:6px;outline:none;">
+        <!-- Kolom Email -->
+        <label for="email" style="display:block;margin-bottom:6px;color:#ffffff">Email</label>
+        <input type="email" id="email" name="email" placeholder="Masukkan email" style="width:100%;padding:10px;margin-bottom:12px;border:none;border-radius:6px;outline:none;">
+        <!-- Kolom Password -->
+        <label for="password" style="display:block;margin-bottom:6px;color:#ffffff">Password</label>
+        <input type="password" id="password" name="password" placeholder="Masukkan password" style="width:100%;padding:10px;margin-bottom:12px;border:none;border-radius:6px;outline:none;">
+        <!-- Kolom Konfirmasi Password -->
+        <label for="confirm" style="display:block;margin-bottom:6px;color:#ffffff">Konfirmasi Password</label>
+        <input type="password" id="confirm" name="confirm" placeholder="Konfirmasi password" style="width:100%;padding:10px;margin-bottom:20px;border:none;border-radius:6px;outline:none;">
+<!-- Biodata User -->
+        <h2 style="text-align:center;margin-bottom:20px;color:#ffffff;">Biodata</h2>
+        <!-- Kolom Nama -->
+        <label for="Nama" style="display:block;margin-bottom:6px;color:#ffffff">Nama Lengkap</label>
+        <input type="text" id="Nama" name="username" placeholder="Masukkan Nama Lengkap" style="width:100%;padding:10px;margin-bottom:12px;border:none;border-radius:6px;outline:none;">
+        <!-- Kolom Nomor Hp -->
+        <label for="Nomor Hp" style="display:block;margin-bottom:6px;color:#ffffff">Nomor Hp</label>
+        <input type="number" id="Nomor Hp" name="Nomor Hp" placeholder="Masukkan Nomor Hp" style="width:100%;padding:10px;margin-bottom:12px;border:none;border-radius:6px;outline:none;">
+        <!-- Jenis Kelamin -->
+        <label style="display:block;margin-bottom:6px;color:#ffffff">Jenis Kelamin</label>
+        <input type="radio" id="Laki-laki" name="Jenis_Kelamin" value="Laki-laki" style="margin-right:8px;color:#ffffff">
+        <label for="Laki-laki" style="margin-right:16px;color:#ffffff">Laki-laki</label>
+        <input type="radio" id="Perempuan" name="Jenis_Kelamin" value="Perempuan" style="margin-right:8px;color:#ffffff">
+        <label for="Perempuan" style="margin-right:16px;color:#ffffff">Perempuan</label>
+        <!-- Alamat Lengkap -->
+        <label for="Alamat Lengkap" style="display:block;margin-bottom:6px;color:#ffffff">Alamat Lengkap</label>
+        <textarea type="text" id="Alamat Lengkap" name="Alamat Lengkap" placeholder="Masukkan Alamat Lengkap" style="width:100%;padding:10px;margin-bottom:12px;border:none;border-radius:6px;outline:none;">
+        </textarea>
+        <!-- Kirim -->
+        <button type="submit" style="width:100%;padding:10px;background:#55883B;border:none;border-radius:6px;color:white;font-weight:bold;cursor:pointer;transition:background 0.2s, color 0.2s;" 
+          onmouseover="this.style.background='#C1E899';this.style.color='black';" 
+          onmouseout="this.style.background='#55883B';this.style.color='white';" 
+          onclick="window.location.href='index.html'; return false;">
+          Register
+        </button>
+        <!-- Kalau Sudah Punya Akun -->
+        <p style="text-align:center;margin-top:15px;font-size:14px;color:#ffffff"> Sudah punya akun? <a href="login user.html" style="color:#55883b;text-decoration:none;">Login</a>
+        </p>
+        </form>
+    </div>
+</body>
+    <!-- Footer -->
+    <footer class="footer">
+      <p>
+        ©2025 Neoverse - Muhammad Ihsan Anwar 251402044 Copyright All Rights
+        Reserved
+      </p>
+    </footer>
+    <!-- Perintah menghilangkan menu navbar -->
+  </body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+  <!-- Identitas HTML -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toko Bahan Kue Cici Mey</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="ikon" href="Ikon Toko.png" type="Ikon" />
+  </head>
+  <!-- Isi -->
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="index.html" class="logo"
+        ><img src="Ikon Toko.png" alt="Logo Toko" style="height: 40px"
+      /></a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+      <label for="menu-toggle" class="hamburger">☰</label>
+      <!-- Tampilan Navbar Mobile -->
+      <div class="mobile-menu">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li>
+            <a href="#">Produk ▼</a>
+            <ul>
+              <li><a href="tepung.html">Tepung Terigu</a></li>
+              <li><a href="gula.html">Gula Pasir</a></li>
+              <li><a href="susu.html">Susu UHT</a></li>
+            </ul>
+          </li>
+        <li><a href="index.html#profil">Profil</a></li>
+          <li><a href="login user.html">Login Akun</a></li>
+        </ul>
+      </div>
+      <!-- Tampilan Navbar Laptop -->
+      <ul class="desktop-menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li>
+          <a href="#">Produk ▼</a>
+          <ul>
+            <li><a href="tepung.html">Tepung Terigu</a></li>
+            <li><a href="gula.html">Gula Pasir</a></li>
+            <li><a href="susu.html">Susu UHT</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html#profil">Profil</a></li>
+        <li><a href="login user.html">Login Akun</a></li>
+      </ul>
+      <div class="search-box">
+        <input type="text" placeholder="Cari..." />
+        <!-- Ikon Keranjang -->
+      </div>
+      <a
+        href="keranjang belanja.html"
+        class="cart-icon"
+        title="Keranjang Belanja"
+        >🛒<span id="cart-count" style="color: yellow; font-weight: bold; margin-left: 5px;">0</span></a>
+    </nav>
+
+    <!-- Card -->
+    <section class="cart-section" style="padding: 20px; max-width: 900px; margin: 20px auto; background: white; border-radius: 10px; box-shadow: 0 0 10px; color:#55883B">
+      <h2>Keranjang Belanja Anda</h2>
+      <table id="cart-table" style="width: 100%; border-collapse: collapse;">
+        <thead>
+          <tr style="background-color: #55883b; color: white;">
+            <th style="padding: 10px; text-align: left;">Produk</th>
+            <th style="padding: 10px; text-align: right;">Harga</th>
+            <th style="padding: 10px; text-align: center;">Jumlah</th>
+            <th style="padding: 10px; text-align: right;">Subtotal</th>
+            <th style="padding: 10px; text-align: center;">Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="cart-items">
+          <!-- Tabel Produk -->
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3" style="text-align: right; font-weight: bold; padding: 10px;">Total:</td>
+            <td id="cart-total" style="text-align: right; font-weight: bold; padding: 10px;">Rp 0</td>
+            <td></td>
+          </tr>
+        </tfoot>
+      </table>
+      <div style="text-align: right; margin-top: 20px;">
+        <button id="clear-cart" style="background-color: #f44336; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">Kosongkan Keranjang</button>
+        <button id="order-now" style="background-color: #4CAF50; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-left: 10px;">Pesan Sekarang</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>
+        ©2025 Neoverse - Muhammad Ihsan Anwar 251402044 Copyright All Rights
+        Reserved
+      </p>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+      function toggleMenu() {
+        var menu = document.querySelector(".mobile-menu");
+        if (menu.style.display === "block") {
+          menu.style.display = "none";
+        } else {
+          menu.style.display = "block";
+        }
+      }
+
+      // Dropdown navbar hamburger di mobile
+      document.addEventListener("DOMContentLoaded", function () {
+        var dropdownLinks = document.querySelectorAll(".mobile-menu ul li > a");
+
+        dropdownLinks.forEach(function (link) {
+          link.addEventListener("click", function (e) {
+            var parentLi = e.target.parentElement;
+            if (parentLi.querySelector("ul")) {
+              e.preventDefault();
+              parentLi.classList.toggle("open");
+            }
+          });
+        });
+
+        // Load cart items from localStorage and display
+        loadCart();
+
+        // Clear cart button
+        document.getElementById('clear-cart').addEventListener('click', function() {
+          localStorage.removeItem('cart');
+          loadCart();
+        });
+      });
+
+      function loadCart() {
+        const cartItemsContainer = document.getElementById('cart-items');
+        const cartTotalElem = document.getElementById('cart-total');
+        const cartCountElem = document.getElementById('cart-count');
+        cartItemsContainer.innerHTML = '';
+
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        let total = 0;
+        let totalCount = 0;
+
+        if (cart.length === 0) {
+          cartItemsContainer.innerHTML = '<tr><td colspan="5" style="text-align:center; padding: 20px;">Keranjang belanja kosong.</td></tr>';
+          cartTotalElem.textContent = 'Rp 0';
+          cartCountElem.textContent = '0';
+          return;
+        }
+
+        cart.forEach((item, index) => {
+          const subtotal = item.price * item.quantity;
+          total += subtotal;
+          totalCount += item.quantity;
+
+          const tr = document.createElement('tr');
+
+          tr.innerHTML = `
+            <td style="padding: 10px;">${item.name}</td>
+            <td style="padding: 10px; text-align: right;">Rp ${item.price.toLocaleString()}</td>
+            <td style="padding: 10px; text-align: center;">
+              <input type="number" min="1" value="${item.quantity}" data-index="${index}" class="quantity-input" style="width: 60px; text-align: center;" />
+            </td>
+            <td style="padding: 10px; text-align: right;">Rp ${subtotal.toLocaleString()}</td>
+            <td style="padding: 10px; text-align: center;">
+              <button data-index="${index}" class="remove-btn" style="background-color: #f44336; color: white; border: none; padding: 5px 10px; border-radius: 5px; cursor: pointer;">Hapus</button>
+            </td>
+          `;
+
+          cartItemsContainer.appendChild(tr);
+        });
+
+        cartTotalElem.textContent = 'Rp ' + total.toLocaleString();
+        cartCountElem.textContent = totalCount;
+
+        // Add event listeners for quantity change and remove buttons
+        document.querySelectorAll('.quantity-input').forEach(input => {
+          input.addEventListener('change', function() {
+            const idx = this.getAttribute('data-index');
+            let newQty = parseInt(this.value);
+            if (isNaN(newQty) || newQty < 1) {
+              newQty = 1;
+              this.value = 1;
+            }
+            updateQuantity(idx, newQty);
+          });
+        });
+
+        document.querySelectorAll('.remove-btn').forEach(button => {
+          button.addEventListener('click', function() {
+            const idx = this.getAttribute('data-index');
+            removeItem(idx);
+          });
+        });
+      }
+
+      function updateQuantity(index, quantity) {
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        cart[index].quantity = quantity;
+        localStorage.setItem('cart', JSON.stringify(cart));
+        loadCart();
+      }
+
+      function removeItem(index) {
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        cart.splice(index, 1);
+        localStorage.setItem('cart', JSON.stringify(cart));
+        loadCart();
+      }
+    </script>
+  </body>
+</html>

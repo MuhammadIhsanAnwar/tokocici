@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+  <!-- Identitas HTML -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Halaman Admin</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="ikon" href="Ikon Toko.png" type="Ikon" />
+  </head>
+  <!-- Style Latar Belakang -->
+  <style>
+       body {
+      position: relative;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #ffffff;
+      min-height: 100vh;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-image: url('15. Halaman Admin.jpg');
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      filter: blur(3px);
+      z-index: -1;
+    }
+  </style>
+  <!-- Isi -->
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="index.html" class="logo"
+        ><img src="Ikon Toko.png" alt="Logo Toko" style="height: 40px"
+      /></a>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+      </ul>
+    </nav>
+
+    <!-- Halaman Admin -->
+    <section class="admin-content">
+      <h1>Data Produk Toko</h1>
+      <table class="product-table">
+        <thead>
+          <tr>
+            <th>Nama Produk</th>
+            <th>Merk</th>
+            <th>Harga</th>
+            <th>Stok</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Tepung Terigu</td>
+            <td>Segitiga Biru 1Kg</td>
+            <td>Rp 15.000</td>
+            <td>50 bungkus</td>
+            <td>
+              <button class="btn-edit">Edit</button>
+              <button class="btn-delete">Hapus</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Tepung Terigu</td>
+            <td>Kunci Biru 1Kg</td>
+            <td>Rp 15.000</td>
+            <td>45 bungkus</td>
+            <td>
+              <button class="btn-edit">Edit</button>
+              <button class="btn-delete">Hapus</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Tepung Terigu</td>
+            <td>Sania 1Kg</td>
+            <td>Rp 15.000</td>
+            <td>20 bungkus</td>
+            <td>
+              <button class="btn-edit">Edit</button>
+              <button class="btn-delete">Hapus</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Gula Pasir</td>
+            <td>Gulaku Gula Tebu 1Kg</td>
+            <td>Rp 15.000</td>
+            <td>30 bungkus</td>
+            <td>
+              <button class="btn-edit">Edit</button>
+              <button class="btn-delete">Hapus</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Gula Pasir</td>
+            <td>Gulaku Gula Tebu Premium 1Kg</td>
+            <td>Rp 16.000</td>
+            <td>27 bungkus</td>
+            <td>
+              <button class="btn-edit">Edit</button>
+              <button class="btn-delete">Hapus</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Gula Pasir</td>
+            <td>Rose Brand Premium 1Kg</td>
+            <td>Rp 17.000</td>
+            <td>25 bungkus</td>
+            <td>
+              <button class="btn-edit">Edit</button>
+              <button class="btn-delete">Hapus</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Susu UHT</td>
+            <td>Ultra Milk 1L</td>
+            <td>Rp 22.000</td>
+            <td>10 kotak</td>
+            <td>
+              <button class="btn-edit">Edit</button>
+              <button class="btn-delete">Hapus</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Susu UHT</td>
+            <td>Greenfields 1L</td>
+            <td>Rp 25.000</td>
+            <td>14 kotak</td>
+            <td>
+              <button class="btn-edit">Edit</button>
+              <button class="btn-delete">Hapus</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Susu UHT</td>
+            <td>Indomilk 1L</td>
+            <td>Rp 20.000</td>
+            <td>20 kotak</td>
+            <td>
+              <button class="btn-edit">Edit</button>
+              <button class="btn-delete">Hapus</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </body>
+    <!-- Footer -->
+    <footer class="footer">
+      <p>
+        ©2025 Neoverse - Muhammad Ihsan Anwar 251402044 Copyright All Rights
+        Reserved
+      </p>
+    </footer>
+      </body>
+</html>

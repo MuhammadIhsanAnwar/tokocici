@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+  <!-- Identitas HTML -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toko Bahan Kue Cici Mey</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="ikon" href="Ikon Toko.png" type="Ikon" />
+  </head>
+  <!-- Isi -->
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="index.html" class="logo"
+        ><img src="Ikon Toko.png" alt="Logo Toko" style="height: 40px"
+      /></a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+      <label for="menu-toggle" class="hamburger">☰</label>
+      <!-- Tampilan Navbar Mobile -->
+      <div class="mobile-menu">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li>
+            <a href="#">Produk ▼</a>
+            <ul>
+              <li><a href="tepung.html">Tepung Terigu</a></li>
+              <li><a href="gula.html">Gula Pasir</a></li>
+              <li><a href="susu.html">Susu UHT</a></li>
+            </ul>
+          </li>
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="login user.html">Login Akun</a></li>
+        </ul>
+      </div>
+      <!-- Tampilan Navbar Laptop -->
+        <ul class="desktop-menu">
+          <li><a href="index.html">Beranda</a></li>
+          <li>
+            <a href="#">Produk ▼</a>
+            <ul>
+              <li><a href="tepung.html">Tepung Terigu</a></li>
+              <li><a href="gula.html">Gula Pasir</a></li>
+              <li><a href="susu.html">Susu UHT</a></li>
+            </ul>
+          </li>
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="login user.html">Login Akun</a></li>
+        </ul>
+        <!-- Kotak Search -->
+      <div class="search-box">
+        <span class="search-icon" id="search-icon">🔍</span>
+        <input type="text" id="search-input" placeholder="Cari..." />
+        <!-- Ikon Keranjang -->
+      </div>
+      <a
+        href="keranjang belanja.html"
+        class="cart-icon"
+        title="Keranjang Belanja"
+        >🛒<span id="cart-count" style="color: #3e5d27; font-weight: bold; margin-left: 5px;">0</span></a
+      >
+    </nav>
+    <!-- ISI CONTENT -->
+    <!-- Bagian video -->
+    <section class="hero">
+      <video autoplay muted loop>
+        <source src="1. Video.mp4" type="video/mp4" />
+        Browser anda tidak mendukung video ini.
+      </video>
+      <div class="hero-text">
+        <h5>Selamat Datang di Toko Bahan Kue Cici Mey!</h5>
+      </div>
+    </section>
+
+    <!-- Profil -->
+    <section class="profile" id="profil">
+      <div class="profile-text">
+        <h2 class="section-title">Profil Toko</h2>
+        <p>
+          Toko Bahan Kue Cici Mey menyediakan berbagai bahan berkualitas untuk kebutuhan pembuatan kue Anda. Kami selalu memberikan produk terbaik dengan harga terjangkau dan pelayanan yang ramah.
+        </p>
+      </div>
+      <div class="profile-image">
+        <img src="11. Gambar Toko.jpg" alt="Gambar Toko" />
+      </div>
+    </section>
+
+    <!-- ProduK -->
+    <section class="products">
+      <h2 class="section-title">Produk Unggulan</h2>
+      <div class="cards-container">
+        <div class="card">
+          <img src="8. Tepung.jpg" alt="Tepung Terigu" />
+          <p>Tepung Terigu</p>
+          <a href="tepung.html" class="btn">Lihat Produk</a>
+        </div>
+        <div class="card">
+          <img src="9. Gula.jpg" alt="Gula Pasir" />
+          <p>Gula Pasir</p>
+          <a href="gula.html" class="btn">Lihat Produk</a>
+        </div>
+        <div class="card">
+          <img src="10. Susu.jpg" alt="Susu UHT" />
+          <p>Susu UHT</p>
+          <a href="susu.html" class="btn">Lihat Produk</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- iklan -->
+    <section class="advertisement">
+      <div class="advertisement-banner">
+        <h2>Pesan Online Sekarang!</h2>
+        <p>Dapatkan diskon 10% untuk pembelian pertama.</p>
+        <a href="login user.html" class="btn">Pesan Sekarang</a>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="contact">
+      <div class="contact-info">
+        <h2 class="section-title">Kontak Toko</h2>
+        <p><strong>Alamat:</strong> Jl. Jalan Nomor 123, Kelurahan Lurah, Kecamatan Camat, Kabupaten Bupati, Provinsi Gubernur, Indonesia</p>
+        <p><strong>Telepon:</strong> 080000000000</p>
+        <p><strong>Email:</strong> info@cicimey.com</p>
+        <p><strong>Jam Operasional:</strong> Senin - Sabtu: 08.00 - 17.00 WIB</p>
+      </div>
+      <div class="contact-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d106.816666!3d-6.200000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5d2e764b12d%3A0x1234567890abcdef!2sJl.%20Contoh%20No.%20123%2C%20Kota%20Contoh%2C%20Indonesia!5e0!3m2!1sen!2sid!4v1234567890123!5m2!1sen!2sid" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>
+        ©2025 Neoverse - Muhammad Ihsan Anwar 251402044 Copyright All Rights
+        Reserved
+      </p>
+    </footer>
+    <!-- Perintah menghilangkan menu navbar -->
+    <script>
+      function toggleMenu() {
+        var menu = document.querySelector(".mobile-menu");
+        if (menu.style.display === "block") {
+          menu.style.display = "none";
+        } else {
+          menu.style.display = "block";
+        }
+      }
+        // Dropdown navbar hamburger di mobile
+        document.addEventListener("DOMContentLoaded", function () {
+          var dropdownLinks = document.querySelectorAll(".mobile-menu ul li > a");
+
+          dropdownLinks.forEach(function (link) {
+            link.addEventListener("click", function (e) {
+              var parentLi = e.target.parentElement;
+              if (parentLi.querySelector("ul")) {
+                e.preventDefault();
+                parentLi.classList.toggle("open");
+              }
+            });
+          });
+
+          // Update nilai keranjang saat halaman direfresh
+          updateCartCount();
+        });
+
+        function updateCartCount() {
+          const cartCountElem = document.getElementById('cart-count');
+          let cart = JSON.parse(localStorage.getItem('cart')) || [];
+          let totalCount = 0;
+          cart.forEach(item => {
+            totalCount += item.quantity;
+          });
+          cartCountElem.textContent = totalCount;
+        }
+    </script>
+  </body>
+</html>

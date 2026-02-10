@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+  <!-- Identitas HTML -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login User</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="ikon" href="Ikon Toko.png" type="Ikon" />
+  </head>
+  <!-- Style Latar Belakang -->
+  <style>
+    body {
+      position: relative;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #ffffff;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-image: url("2. Login User.jpg");
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      filter: blur(3px);
+      z-index: -1;
+    }
+  </style>
+  <!-- Isi -->
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="index.html" class="logo"
+        ><img src="Ikon Toko.png" alt="Logo Toko" style="height: 40px"
+      /></a>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+      </ul>
+    </nav>
+    <!-- Form Login -->
+    <div
+      style="
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 40px 0;
+      "
+    >
+      <form
+        style="
+          background: rgb(85, 136, 59, 0.3);
+          padding: 30px;
+          border-radius: 12px;
+          box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+          width: 320px;
+        "
+        action="index.html"
+        method="post"
+      >
+        <div
+          style="display: flex; justify-content: center; margin-bottom: 20px"
+        >
+          <img
+            style="width: 85px; height: 81px"
+            src="Ikon Toko.png"
+            alt="ikon"
+          />
+        </div>
+        <h2 style="text-align: center; margin-bottom: 20px; color: white">
+          Login User
+        </h2>
+        <!-- Kolom Username    -->
+        <label
+          for="username"
+          style="display: block; margin-bottom: 6px; color: white"
+          >Username</label
+        >
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Masukkan username"
+          style="
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 6px;
+            outline: none;
+          "
+        />
+        <!-- Kolom Password -->
+        <label
+          for="password"
+          style="display: block; margin-bottom: 6px; color: white"
+          >Password</label
+        >
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Masukkan password"
+          style="
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 6px;
+            outline: none;
+          "
+        />
+        <!-- Tombol Submit -->
+        <button
+          type="submit"
+          style="
+            width: 100%;
+            padding: 10px;
+            background: #55883b;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s;
+          "
+          onmouseover="this.style.background='#C1E899';this.style.color='black';"
+          onmouseout="this.style.background='#55883B';this.style.color='white';"
+          onclick="window.location.href='index.html'; return false;"
+        >
+          Login
+        </button>
+        <!-- Jika tidak punya akun -->
+        <p
+          style="
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+            color: white;
+          "
+        >
+          Belum punya akun?
+          <a href="register.html" style="color: #55883b; text-decoration: none"
+            >Daftar</a
+          >
+        </p>
+        <p
+          style="
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+            color: white;
+          "
+        >
+          Login
+          <a
+            href="login admin.html"
+            style="color: #55883b; text-decoration: none"
+            >Admin</a
+          >
+        </p>
+      </form>
+    </div>
+    <!-- Footer -->
+    <footer class="footer">
+      <p>
+        ©2025 Neoverse - Muhammad Ihsan Anwar 251402044 Copyright All Rights
+        Reserved
+      </p>
+    </footer>
+  </body>
+</html>
